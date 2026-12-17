@@ -1,3 +1,6 @@
+// THE RESTORER'S LIE — spot-the-difference entry for make.fun (Node 22, standard library only).
+// Ines Vale circles 9 lies in each of 144 forged paintings before the auction hammer falls,
+// while Tomas the Restorer swabs away a found lie every 18 seconds. 1,296 lies, 20 kinds.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
